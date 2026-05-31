@@ -1,0 +1,69 @@
+--select*
+--From EmployeeDemographics
+--select*
+--from EmployeeSalary
+--Select*
+--from EmployeeDemographics
+--inner join EmployeeSalary
+--on EmployeeDemographics.EmployeeID=EmployeeSalary.EmployeeID
+--select*
+--From EmployeeDemographics
+--select*
+--from EmployeeSalary
+--Select*
+--from EmployeeDemographics
+--Left Outer join EmployeeSalary
+--on EmployeeDemographics.EmployeeID=EmployeeSalary.EmployeeID
+--select*
+--From EmployeeDemographics
+--select*
+--from EmployeeSalary
+--Select*
+--from EmployeeDemographics
+--Right Outer join EmployeeSalary
+--on EmployeeDemographics.EmployeeID=EmployeeSalary.EmployeeID
+--select*
+--From EmployeeDemographics
+--UNION ALL
+--select*
+--from WareHouseEmployeeDemographics
+
+--select*
+--From EmployeeDemographics
+--UNION ALL
+--select*
+--from WareHouseEmployeeDemographics
+--Order by EmployeeID
+
+--Select FirstName, LastName, Age,
+--case
+--when age>30 then 'old'
+--else 'young'
+--end
+--from EmployeeDemographics
+--where age is not Null
+--order by Age
+--Select FirstName,LastName,JobTitle, Salary, 
+--case
+--when jobtitle ='salesman' then salary +(salary * .10)
+--when jobtitle = 'Accountant' then salary + (salary * .05)
+--When Jobtitle = 'HR' then Salary +(Salary * .000001)
+--Else salary + (salary * .03)
+--End As Slaryafterraise
+--from EmployeeDemographics
+--join EmployeeSalary
+--on EmployeeDemographics.EmployeeID=EmployeeSalary.EmployeeID
+--Select*
+--from EmployeeDemographics
+--update EmployeeDemographics
+--set EmployeeID = 1012
+--where FirstName = 'Holly' and LastName = 'Flax'
+--Select*
+--from EmployeeDemographics
+--update EmployeeDemographics
+--set Age = 31, Gender = 'Female'
+--where FirstName = 'Holly' and LastName = 'Flax'
+--delete from EmployeeDemographics
+--where EmployeeID = 1005
+
+
